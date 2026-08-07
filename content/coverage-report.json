@@ -1,0 +1,2401 @@
+{
+  "generatedAt": "2026-08-07",
+  "standard": "FAA-S-ACS-10B",
+  "totals": {
+    "base": 272,
+    "generated": 800,
+    "official": 46,
+    "total": 1124,
+    "acsElements": 176
+  },
+  "uncoveredCount": 0,
+  "unresolvedConflictCount": 0,
+  "elements": [
+    {
+      "acsCode": "UA.I.A.K1",
+      "description": "Applicability of 14 CFR part 107 to small unmanned aircraft operations.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.A.K2",
+      "description": "Definitions used in 14 CFR part 107.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.A.K3",
+      "description": "The ramifications of falsification, reproduction, or alteration of a certificate, rating, authorization,",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.A.K4",
+      "description": "Accident reporting.",
+      "domain": "Regulations",
+      "questionCount": 7,
+      "templateCount": 0,
+      "sourceReferences": [
+        "ecfr-107",
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.A.K5",
+      "description": "Inspection, testing, and demonstration of compliance.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.A.K6",
+      "description": "Multiple category sUAS.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.A.K7",
+      "description": "Record retention.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.A.K8",
+      "description": "Previously manufactured sUAS.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K1",
+      "description": "Registration requirements for sUAS.",
+      "domain": "Regulations",
+      "questionCount": 4,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "ecfr-107"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K2",
+      "description": "Requirement for the sUAS to be in a condition for safe operation.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K3",
+      "description": "Medical condition(s) that would interfere with safe operation of an sUAS.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K4",
+      "description": "Responsibility and authority of the remote PIC.",
+      "domain": "Regulations",
+      "questionCount": 4,
+      "templateCount": 0,
+      "sourceReferences": [
+        "ecfr-107",
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K4a",
+      "description": "a. Allowing a person other than the remote PIC to manipulate the flight controls",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K5",
+      "description": "Regulatory deviation and reporting requirements for in-flight emergencies.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K6",
+      "description": "Hazardous operations.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K6a",
+      "description": "a. Careless or reckless",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K6b",
+      "description": "b. Dropping an object",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K7",
+      "description": "Operating from a moving aircraft or moving land- or water-borne vehicle.",
+      "domain": "Regulations",
+      "questionCount": 4,
+      "templateCount": 0,
+      "sourceReferences": [
+        "ecfr-107",
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K8",
+      "description": "Alcohol or drugs and the provisions on prohibition of use.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K9",
+      "description": "Daylight operations.",
+      "domain": "Regulations",
+      "questionCount": 2,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "ecfr-107"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K10",
+      "description": "Visual line of sight (VLOS) aircraft operations.",
+      "domain": "Regulations",
+      "questionCount": 4,
+      "templateCount": 0,
+      "sourceReferences": [
+        "ecfr-107",
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K11",
+      "description": "Requirements when a visual observer is used.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K12",
+      "description": "Prohibition of operating multiple sUAS.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K13",
+      "description": "Prohibition of carrying hazardous material.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K14",
+      "description": "Staying safely away from other aircraft and right-of-way rules.",
+      "domain": "Regulations",
+      "questionCount": 4,
+      "templateCount": 0,
+      "sourceReferences": [
+        "ecfr-107",
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K14a",
+      "description": "a. See and avoid other aircraft and other potential hazard considerations of the remote PIC",
+      "domain": "Regulations",
+      "questionCount": 2,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "ecfr-107"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K15",
+      "description": "Operations over human beings (Refer to Area of Operation I, Task E).",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K16",
+      "description": "Prior authorization required for operation in certain airspace.",
+      "domain": "Regulations",
+      "questionCount": 5,
+      "templateCount": 0,
+      "sourceReferences": [
+        "ecfr-107",
+        "faa-acs-10b",
+        "faa-uag-samples-2021"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K17",
+      "description": "Operating in the vicinity of airports.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K18",
+      "description": "Operating in prohibited or restricted areas.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K19",
+      "description": "Flight restrictions in the proximity of certain areas designated by notice to airmen (NOTAM).",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K20",
+      "description": "Preflight familiarization, inspection, and actions for aircraft operations.",
+      "domain": "Regulations",
+      "questionCount": 102,
+      "templateCount": 1,
+      "sourceReferences": [
+        "faa-ac-107-2a",
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "ecfr-107"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K21",
+      "description": "Operating limitations for sUAS.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K21a",
+      "description": "a. Maximum groundspeed",
+      "domain": "Regulations",
+      "questionCount": 4,
+      "templateCount": 0,
+      "sourceReferences": [
+        "ecfr-107",
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K21b",
+      "description": "b. Altitude limitations",
+      "domain": "Regulations",
+      "questionCount": 204,
+      "templateCount": 2,
+      "sourceReferences": [
+        "ecfr-107",
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K21c",
+      "description": "c. Minimum visibility",
+      "domain": "Regulations",
+      "questionCount": 4,
+      "templateCount": 0,
+      "sourceReferences": [
+        "ecfr-107",
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K21d",
+      "description": "d. Cloud clearance requirements",
+      "domain": "Regulations",
+      "questionCount": 104,
+      "templateCount": 1,
+      "sourceReferences": [
+        "ecfr-107",
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K22",
+      "description": "Requirements for a Remote Pilot Certificate with an sUAS rating.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K23",
+      "description": "Automated operations.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K24",
+      "description": "Civil twilight operations.",
+      "domain": "Regulations",
+      "questionCount": 31,
+      "templateCount": 1,
+      "sourceReferences": [
+        "ecfr-107",
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K25",
+      "description": "Night operations.",
+      "domain": "Regulations",
+      "questionCount": 78,
+      "templateCount": 1,
+      "sourceReferences": [
+        "ecfr-107",
+        "faa-acs-10b",
+        "faa-uag-samples-2021"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K26",
+      "description": "Transportation of property.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K27",
+      "description": "ATC transponder equipment prohibition.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.B.K28",
+      "description": "ADS-B Out prohibition.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.C.K1",
+      "description": "Offenses involving alcohol or drugs.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.C.K2",
+      "description": "The consequences of refusing to submit to a drug or alcohol test or to furnish test results.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.C.K3",
+      "description": "The eligibility requirements for a Remote Pilot Certificate with an sUAS rating.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.C.K4",
+      "description": "Aeronautical knowledge recency.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.D.K1",
+      "description": "Waiver policy and requirements.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.E.K1",
+      "description": "Remote pilot responsibilities when operating over people.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.E.K2",
+      "description": "Operations over people at night.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.E.K3",
+      "description": "Category of operations, including:",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.E.K3a",
+      "description": "a. Category 1",
+      "domain": "Regulations",
+      "questionCount": 5,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-oop",
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "ecfr-107"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.E.K3b",
+      "description": "b. Category 2",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.E.K3c",
+      "description": "c. Category 3",
+      "domain": "Regulations",
+      "questionCount": 4,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-oop",
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.E.K3d",
+      "description": "d. Category 4",
+      "domain": "Regulations",
+      "questionCount": 5,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-oop",
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "ecfr-107"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.E.K4",
+      "description": "Selecting an operational area.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.E.K5",
+      "description": "Minimum distances from a person.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.E.K6",
+      "description": "Operations over moving vehicles.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.E.K7",
+      "description": "Modifications to an sUAS.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.E.K8",
+      "description": "Closed and restricted access sites.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.E.K9",
+      "description": "Remote Pilot operating instructions.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.E.K10",
+      "description": "Required components and Category declaration.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.E.K11",
+      "description": "Optional components.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.E.K12",
+      "description": "Applicant produced, designed, or modified sUAS for operations over people.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.E.K13",
+      "description": "Declaration of Compliance (DoC).",
+      "domain": "Regulations",
+      "questionCount": 7,
+      "templateCount": 0,
+      "sourceReferences": [
+        "ecfr-107",
+        "faa-acs-10b",
+        "faa-oop"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.E.K14",
+      "description": "Maintenance of an sUAS that is eligible for operations over people.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.E.K15",
+      "description": "Means of Compliance (MoC).",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.E.K16",
+      "description": "Impact kinetic energy.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.E.K17",
+      "description": "Exposed rotating parts.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.F.K1",
+      "description": "Standard remote identification.",
+      "domain": "Regulations",
+      "questionCount": 5,
+      "templateCount": 0,
+      "sourceReferences": [
+        "ecfr-89",
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "ecfr-107"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.F.K2",
+      "description": "Alternative remote identification.",
+      "domain": "Regulations",
+      "questionCount": 7,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-remote-id",
+        "faa-acs-10b",
+        "ecfr-89"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.F.K3",
+      "description": "Operations for aeronautical research.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.F.K4",
+      "description": "ADS-B Out.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.F.K5",
+      "description": "Confirmation of identification.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.F.K6",
+      "description": "Minimum message elements broadcast for remote identification.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.I.F.K7",
+      "description": "Product labeling.",
+      "domain": "Regulations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.A.K1",
+      "description": "General airspace:",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.A.K1a",
+      "description": "a. Class B controlled airspace",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.A.K1b",
+      "description": "b. Class C controlled airspace",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 3,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "ecfr-107"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.A.K1c",
+      "description": "c. Class D controlled airspace",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.A.K1d",
+      "description": "d. Class E controlled airspace",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.A.K1e",
+      "description": "e. Class G uncontrolled airspace",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.A.K2",
+      "description": "Special-use airspace, such as prohibited, restricted, warning areas, military operation areas, alert",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 3,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "ecfr-107"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.A.K3",
+      "description": "Other airspace areas, such as Airport Advisory Services, Military Training Routes (MTRs), Temporary",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 2,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "ecfr-107"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.A.K4",
+      "description": "Air Traffic Control (ATC) and the NAS.",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.B.K1",
+      "description": "Basic weather minimums.",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 101,
+      "templateCount": 1,
+      "sourceReferences": [
+        "ecfr-107",
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.B.K2",
+      "description": "ATC authorizations and related operating limitations.",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 5,
+      "templateCount": 1,
+      "sourceReferences": [
+        "faa-laanc",
+        "faa-acs-10b",
+        "faa-vfr-charts",
+        "ecfr-107"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.B.K3",
+      "description": "Operations near airports.",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.B.K4",
+      "description": "Potential flight hazards.",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.B.K4a",
+      "description": "a. Common aircraft accident causal factors",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.B.K4b",
+      "description": "b. Avoid flight beneath unmanned balloons",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.B.K4c",
+      "description": "c. Emergency airborne inspection of other aircraft",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.B.K4d",
+      "description": "d. Precipitation static",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.B.K4e",
+      "description": "e. Light amplification by stimulated emission of radiation (laser) operations and reporting illumination",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.B.K4f",
+      "description": "f. Avoiding flight in the vicinity of thermal plumes such as smoke stacks and cooling towers",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.B.K4g",
+      "description": "g. Flying in the wire environment",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.B.K5",
+      "description": "The NOTAM system, including how to obtain an established NOTAM through Flight Service.",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 2,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "ecfr-107"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.B.K6",
+      "description": "Operator equipment for night flight.",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.B.K7",
+      "description": "Ground structures and ground structure lighting.",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.B.K8",
+      "description": "Hazards on the ground that do not have lighting.",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.B.K9",
+      "description": "Manned aircraft lighting.",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.II.B.K10",
+      "description": "sUAS lighting requirements.",
+      "domain": "Airspace Classification and Operating Requirements",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.III.A.K1",
+      "description": "Internet weather briefing and sources of weather available for flight planning purposes.",
+      "domain": "Weather",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.III.A.K2",
+      "description": "Aviation routine weather reports (METAR).",
+      "domain": "Weather",
+      "questionCount": 106,
+      "templateCount": 1,
+      "sourceReferences": [
+        "faa-ac-107-2a",
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "ecfr-107"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.III.A.K3",
+      "description": "Terminal aerodrome forecasts (TAF).",
+      "domain": "Weather",
+      "questionCount": 4,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-ac-107-2a",
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.III.A.K4",
+      "description": "Weather charts.",
+      "domain": "Weather",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.III.A.K5",
+      "description": "Automated surface observing systems (ASOS) and automated weather observing systems (AWOS).",
+      "domain": "Weather",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.III.B.K1",
+      "description": "Weather factors and their effects on performance.",
+      "domain": "Weather",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.III.B.K1a",
+      "description": "a. Density altitude",
+      "domain": "Weather",
+      "questionCount": 5,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-ac-107-2a",
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "ecfr-107"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.III.B.K1b",
+      "description": "b. Wind and currents",
+      "domain": "Weather",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.III.B.K1c",
+      "description": "c. Atmospheric stability, pressure, and temperature",
+      "domain": "Weather",
+      "questionCount": 2,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "ecfr-107"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.III.B.K1d",
+      "description": "d. Air masses and fronts",
+      "domain": "Weather",
+      "questionCount": 2,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "ecfr-107"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.III.B.K1e",
+      "description": "e. Thunderstorms and microbursts",
+      "domain": "Weather",
+      "questionCount": 4,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-ac-107-2a",
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.III.B.K1f",
+      "description": "f. Tornadoes",
+      "domain": "Weather",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.III.B.K1g",
+      "description": "g. Icing",
+      "domain": "Weather",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.III.B.K1h",
+      "description": "h. Hail",
+      "domain": "Weather",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.III.B.K1i",
+      "description": "i. Fog",
+      "domain": "Weather",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.III.B.K1j",
+      "description": "j. Ceiling and visibility",
+      "domain": "Weather",
+      "questionCount": 2,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "ecfr-107"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.III.B.K1k",
+      "description": "k. Lightning",
+      "domain": "Weather",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.IV.A.K1",
+      "description": "General loading and performance, including:",
+      "domain": "Loading and Performance",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.IV.A.K1a",
+      "description": "a. Effects of loading changes",
+      "domain": "Loading and Performance",
+      "questionCount": 103,
+      "templateCount": 1,
+      "sourceReferences": [
+        "faa-testing-supplement",
+        "faa-ac-107-2a",
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "ecfr-107"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.IV.A.K1b",
+      "description": "b. Balance, stability, and center of gravity",
+      "domain": "Loading and Performance",
+      "questionCount": 6,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-ac-107-2a",
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "ecfr-107"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.IV.A.K2",
+      "description": "Importance and use of performance data to calculate the effect on the aircraft’s performance of an",
+      "domain": "Loading and Performance",
+      "questionCount": 201,
+      "templateCount": 2,
+      "sourceReferences": [
+        "faa-ac-107-2a",
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.A.K1",
+      "description": "Airport operations with and without an operating control tower.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.A.K2",
+      "description": "The description and use of a Common Traffic Advisory Frequency (CTAF) to monitor manned",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.A.K3",
+      "description": "Recommended traffic advisory procedures used by manned aircraft pilots such as self-announcing of",
+      "domain": "Operations",
+      "questionCount": 2,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "faa-ac-107-2a"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.A.K4",
+      "description": "Aeronautical advisory communication station (UNICOM) and associated communication",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.A.K5",
+      "description": "Automatic Terminal Information Service (ATIS).",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.A.K6",
+      "description": "Aircraft call signs and registration numbers.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.A.K7",
+      "description": "The phonetic alphabet.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.A.K8",
+      "description": "Phraseology: altitudes, directions, speed, and time.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.B.K1",
+      "description": "Types of airports such as towered, uncontrolled towered, heliport, and seaplane bases.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.B.K2",
+      "description": "ATC towers, such as ensuring the remote pilot can monitor and interpret ATC communications",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.B.K3",
+      "description": "Runway markings and signage.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.B.K4",
+      "description": "Traffic patterns used by manned aircraft pilots.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.B.K5",
+      "description": "Security Identification Display Areas (SIDA).",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.B.K6",
+      "description": "Sources for airport data.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.B.K6a",
+      "description": "a. Aeronautical charts",
+      "domain": "Operations",
+      "questionCount": 11,
+      "templateCount": 1,
+      "sourceReferences": [
+        "faa-acs-10b",
+        "faa-vfr-charts",
+        "faa-uag-samples-2021",
+        "faa-ac-107-2a"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.B.K6b",
+      "description": "b. Chart Supplements",
+      "domain": "Operations",
+      "questionCount": 2,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "faa-ac-107-2a"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.B.K7",
+      "description": "Avoiding bird and wildlife hazards and reporting collisions between aircraft and wildlife.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.B.K8",
+      "description": "Airport and seaplane base lighting.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.C.K1",
+      "description": "Emergency planning and communication.",
+      "domain": "Operations",
+      "questionCount": 3,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "faa-ac-107-2a"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.C.K2",
+      "description": "Characteristics and potential hazards of lithium batteries.",
+      "domain": "Operations",
+      "questionCount": 4,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-ac-107-2a",
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.C.K2a",
+      "description": "a. Safe transportation such as proper inspection and handling",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.C.K2b",
+      "description": "b. Safe charging",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.C.K2c",
+      "description": "c. Safe usage",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.C.K2d",
+      "description": "d. Risks of fires involving lithium batteries",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.C.K3",
+      "description": "Loss of aircraft control link and fly-aways.",
+      "domain": "Operations",
+      "questionCount": 4,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-ac-107-2a",
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.C.K4",
+      "description": "Loss of Global Positioning System (GPS) signal during flight and potential consequences.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.C.K5",
+      "description": "Frequency spectrums and associated limitations.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.C.K6",
+      "description": "Procedures for operations over people.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.C.K7",
+      "description": "Procedures for operations at night.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.D.K1",
+      "description": "Aeronautical decision-making (ADM).",
+      "domain": "Operations",
+      "questionCount": 3,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "faa-ac-107-2a"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.D.K1a",
+      "description": "a. Effective team communication",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.D.K1b",
+      "description": "b. Task management",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.D.K2",
+      "description": "Crew Resource Management (CRM).",
+      "domain": "Operations",
+      "questionCount": 5,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-ac-107-2a",
+        "faa-acs-10b",
+        "faa-uag-samples-2021"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.D.K3",
+      "description": "Situational awareness.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.D.K4",
+      "description": "Hazardous attitudes.",
+      "domain": "Operations",
+      "questionCount": 6,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-ac-107-2a",
+        "faa-acs-10b",
+        "faa-uag-samples-2021"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.D.K5",
+      "description": "Hazard identification and risk assessment.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.E.K1",
+      "description": "Physiological considerations and their effects on safety such as dehydration and heatstroke.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.E.K2",
+      "description": "Drug and alcohol use.",
+      "domain": "Operations",
+      "questionCount": 2,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "faa-ac-107-2a"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.E.K3",
+      "description": "Prescription and over-the-counter medication.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.E.K4",
+      "description": "Hyperventilation.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.E.K5",
+      "description": "Stress and fatigue.",
+      "domain": "Operations",
+      "questionCount": 5,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-ac-107-2a",
+        "faa-acs-10b",
+        "faa-uag-samples-2021"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.E.K6",
+      "description": "Factors affecting vision.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.E.K7",
+      "description": "Fitness for flight.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.E.K8",
+      "description": "Physiological aspects of night operation.",
+      "domain": "Operations",
+      "questionCount": 2,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "faa-ac-107-2a"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.E.K9",
+      "description": "Night illusions.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.F.K1",
+      "description": "Basic maintenance.",
+      "domain": "Operations",
+      "questionCount": 2,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "faa-ac-107-2a"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.F.K2",
+      "description": "Preflight inspection.",
+      "domain": "Operations",
+      "questionCount": 2,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b",
+        "faa-uag-samples-2021",
+        "faa-ac-107-2a"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.F.K3",
+      "description": "Techniques to mitigate mechanical failures of all elements used in sUAS operations such as the battery",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.F.K4",
+      "description": "Appropriate record keeping.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.F.K5",
+      "description": "Persons that may perform maintenance on an sUAS.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.F.K6",
+      "description": "Preflight inspection for night operations.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    },
+    {
+      "acsCode": "UA.V.F.K7",
+      "description": "Manufacturer's Declaration of Compliance for Category 2 and 3 operations.",
+      "domain": "Operations",
+      "questionCount": 1,
+      "templateCount": 0,
+      "sourceReferences": [
+        "faa-acs-10b"
+      ],
+      "lastVerificationDate": "2026-08-07",
+      "uncovered": false,
+      "unresolvedSourceConflict": null
+    }
+  ]
+}

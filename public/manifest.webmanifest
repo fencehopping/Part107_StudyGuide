@@ -1,0 +1,14 @@
+{
+  "name": "FAA Remote Pilot Certificate Prep",
+  "short_name": "Remote Pilot Prep",
+  "description": "Local-first preparation for the FAA Remote Pilot Certificate and UAG knowledge test.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7f9",
+  "theme_color": "#0f6b8f",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

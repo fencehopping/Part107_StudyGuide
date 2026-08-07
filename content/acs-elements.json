@@ -1,0 +1,1234 @@
+[
+  {
+    "code": "UA.I.A.K1",
+    "domain": "Regulations",
+    "description": "Applicability of 14 CFR part 107 to small unmanned aircraft operations.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.A.K2",
+    "domain": "Regulations",
+    "description": "Definitions used in 14 CFR part 107.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.A.K3",
+    "domain": "Regulations",
+    "description": "The ramifications of falsification, reproduction, or alteration of a certificate, rating, authorization,",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.A.K4",
+    "domain": "Regulations",
+    "description": "Accident reporting.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.A.K5",
+    "domain": "Regulations",
+    "description": "Inspection, testing, and demonstration of compliance.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.A.K6",
+    "domain": "Regulations",
+    "description": "Multiple category sUAS.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.A.K7",
+    "domain": "Regulations",
+    "description": "Record retention.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.A.K8",
+    "domain": "Regulations",
+    "description": "Previously manufactured sUAS.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K1",
+    "domain": "Regulations",
+    "description": "Registration requirements for sUAS.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K2",
+    "domain": "Regulations",
+    "description": "Requirement for the sUAS to be in a condition for safe operation.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K3",
+    "domain": "Regulations",
+    "description": "Medical condition(s) that would interfere with safe operation of an sUAS.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K4",
+    "domain": "Regulations",
+    "description": "Responsibility and authority of the remote PIC.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K4a",
+    "domain": "Regulations",
+    "description": "a. Allowing a person other than the remote PIC to manipulate the flight controls",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K5",
+    "domain": "Regulations",
+    "description": "Regulatory deviation and reporting requirements for in-flight emergencies.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K6",
+    "domain": "Regulations",
+    "description": "Hazardous operations.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K6a",
+    "domain": "Regulations",
+    "description": "a. Careless or reckless",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K6b",
+    "domain": "Regulations",
+    "description": "b. Dropping an object",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K7",
+    "domain": "Regulations",
+    "description": "Operating from a moving aircraft or moving land- or water-borne vehicle.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K8",
+    "domain": "Regulations",
+    "description": "Alcohol or drugs and the provisions on prohibition of use.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K9",
+    "domain": "Regulations",
+    "description": "Daylight operations.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K10",
+    "domain": "Regulations",
+    "description": "Visual line of sight (VLOS) aircraft operations.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K11",
+    "domain": "Regulations",
+    "description": "Requirements when a visual observer is used.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K12",
+    "domain": "Regulations",
+    "description": "Prohibition of operating multiple sUAS.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K13",
+    "domain": "Regulations",
+    "description": "Prohibition of carrying hazardous material.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K14",
+    "domain": "Regulations",
+    "description": "Staying safely away from other aircraft and right-of-way rules.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K14a",
+    "domain": "Regulations",
+    "description": "a. See and avoid other aircraft and other potential hazard considerations of the remote PIC",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K15",
+    "domain": "Regulations",
+    "description": "Operations over human beings (Refer to Area of Operation I, Task E).",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K16",
+    "domain": "Regulations",
+    "description": "Prior authorization required for operation in certain airspace.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K17",
+    "domain": "Regulations",
+    "description": "Operating in the vicinity of airports.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K18",
+    "domain": "Regulations",
+    "description": "Operating in prohibited or restricted areas.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K19",
+    "domain": "Regulations",
+    "description": "Flight restrictions in the proximity of certain areas designated by notice to airmen (NOTAM).",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K20",
+    "domain": "Regulations",
+    "description": "Preflight familiarization, inspection, and actions for aircraft operations.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K21",
+    "domain": "Regulations",
+    "description": "Operating limitations for sUAS.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K21a",
+    "domain": "Regulations",
+    "description": "a. Maximum groundspeed",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K21b",
+    "domain": "Regulations",
+    "description": "b. Altitude limitations",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K21c",
+    "domain": "Regulations",
+    "description": "c. Minimum visibility",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K21d",
+    "domain": "Regulations",
+    "description": "d. Cloud clearance requirements",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K22",
+    "domain": "Regulations",
+    "description": "Requirements for a Remote Pilot Certificate with an sUAS rating.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K23",
+    "domain": "Regulations",
+    "description": "Automated operations.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K24",
+    "domain": "Regulations",
+    "description": "Civil twilight operations.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K25",
+    "domain": "Regulations",
+    "description": "Night operations.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K26",
+    "domain": "Regulations",
+    "description": "Transportation of property.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K27",
+    "domain": "Regulations",
+    "description": "ATC transponder equipment prohibition.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.B.K28",
+    "domain": "Regulations",
+    "description": "ADS-B Out prohibition.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.C.K1",
+    "domain": "Regulations",
+    "description": "Offenses involving alcohol or drugs.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.C.K2",
+    "domain": "Regulations",
+    "description": "The consequences of refusing to submit to a drug or alcohol test or to furnish test results.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.C.K3",
+    "domain": "Regulations",
+    "description": "The eligibility requirements for a Remote Pilot Certificate with an sUAS rating.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.C.K4",
+    "domain": "Regulations",
+    "description": "Aeronautical knowledge recency.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.D.K1",
+    "domain": "Regulations",
+    "description": "Waiver policy and requirements.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.E.K1",
+    "domain": "Regulations",
+    "description": "Remote pilot responsibilities when operating over people.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.E.K2",
+    "domain": "Regulations",
+    "description": "Operations over people at night.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.E.K3",
+    "domain": "Regulations",
+    "description": "Category of operations, including:",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.E.K3a",
+    "domain": "Regulations",
+    "description": "a. Category 1",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.E.K3b",
+    "domain": "Regulations",
+    "description": "b. Category 2",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.E.K3c",
+    "domain": "Regulations",
+    "description": "c. Category 3",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.E.K3d",
+    "domain": "Regulations",
+    "description": "d. Category 4",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.E.K4",
+    "domain": "Regulations",
+    "description": "Selecting an operational area.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.E.K5",
+    "domain": "Regulations",
+    "description": "Minimum distances from a person.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.E.K6",
+    "domain": "Regulations",
+    "description": "Operations over moving vehicles.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.E.K7",
+    "domain": "Regulations",
+    "description": "Modifications to an sUAS.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.E.K8",
+    "domain": "Regulations",
+    "description": "Closed and restricted access sites.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.E.K9",
+    "domain": "Regulations",
+    "description": "Remote Pilot operating instructions.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.E.K10",
+    "domain": "Regulations",
+    "description": "Required components and Category declaration.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.E.K11",
+    "domain": "Regulations",
+    "description": "Optional components.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.E.K12",
+    "domain": "Regulations",
+    "description": "Applicant produced, designed, or modified sUAS for operations over people.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.E.K13",
+    "domain": "Regulations",
+    "description": "Declaration of Compliance (DoC).",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.E.K14",
+    "domain": "Regulations",
+    "description": "Maintenance of an sUAS that is eligible for operations over people.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.E.K15",
+    "domain": "Regulations",
+    "description": "Means of Compliance (MoC).",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.E.K16",
+    "domain": "Regulations",
+    "description": "Impact kinetic energy.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.E.K17",
+    "domain": "Regulations",
+    "description": "Exposed rotating parts.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.F.K1",
+    "domain": "Regulations",
+    "description": "Standard remote identification.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.F.K2",
+    "domain": "Regulations",
+    "description": "Alternative remote identification.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.F.K3",
+    "domain": "Regulations",
+    "description": "Operations for aeronautical research.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.F.K4",
+    "domain": "Regulations",
+    "description": "ADS-B Out.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.F.K5",
+    "domain": "Regulations",
+    "description": "Confirmation of identification.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.F.K6",
+    "domain": "Regulations",
+    "description": "Minimum message elements broadcast for remote identification.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.I.F.K7",
+    "domain": "Regulations",
+    "description": "Product labeling.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.A.K1",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "General airspace:",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.A.K1a",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "a. Class B controlled airspace",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.A.K1b",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "b. Class C controlled airspace",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.A.K1c",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "c. Class D controlled airspace",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.A.K1d",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "d. Class E controlled airspace",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.A.K1e",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "e. Class G uncontrolled airspace",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.A.K2",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "Special-use airspace, such as prohibited, restricted, warning areas, military operation areas, alert",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.A.K3",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "Other airspace areas, such as Airport Advisory Services, Military Training Routes (MTRs), Temporary",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.A.K4",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "Air Traffic Control (ATC) and the NAS.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.B.K1",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "Basic weather minimums.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.B.K2",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "ATC authorizations and related operating limitations.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.B.K3",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "Operations near airports.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.B.K4",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "Potential flight hazards.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.B.K4a",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "a. Common aircraft accident causal factors",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.B.K4b",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "b. Avoid flight beneath unmanned balloons",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.B.K4c",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "c. Emergency airborne inspection of other aircraft",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.B.K4d",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "d. Precipitation static",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.B.K4e",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "e. Light amplification by stimulated emission of radiation (laser) operations and reporting illumination",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.B.K4f",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "f. Avoiding flight in the vicinity of thermal plumes such as smoke stacks and cooling towers",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.B.K4g",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "g. Flying in the wire environment",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.B.K5",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "The NOTAM system, including how to obtain an established NOTAM through Flight Service.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.B.K6",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "Operator equipment for night flight.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.B.K7",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "Ground structures and ground structure lighting.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.B.K8",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "Hazards on the ground that do not have lighting.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.B.K9",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "Manned aircraft lighting.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.II.B.K10",
+    "domain": "Airspace Classification and Operating Requirements",
+    "description": "sUAS lighting requirements.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.III.A.K1",
+    "domain": "Weather",
+    "description": "Internet weather briefing and sources of weather available for flight planning purposes.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.III.A.K2",
+    "domain": "Weather",
+    "description": "Aviation routine weather reports (METAR).",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.III.A.K3",
+    "domain": "Weather",
+    "description": "Terminal aerodrome forecasts (TAF).",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.III.A.K4",
+    "domain": "Weather",
+    "description": "Weather charts.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.III.A.K5",
+    "domain": "Weather",
+    "description": "Automated surface observing systems (ASOS) and automated weather observing systems (AWOS).",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.III.B.K1",
+    "domain": "Weather",
+    "description": "Weather factors and their effects on performance.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.III.B.K1a",
+    "domain": "Weather",
+    "description": "a. Density altitude",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.III.B.K1b",
+    "domain": "Weather",
+    "description": "b. Wind and currents",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.III.B.K1c",
+    "domain": "Weather",
+    "description": "c. Atmospheric stability, pressure, and temperature",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.III.B.K1d",
+    "domain": "Weather",
+    "description": "d. Air masses and fronts",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.III.B.K1e",
+    "domain": "Weather",
+    "description": "e. Thunderstorms and microbursts",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.III.B.K1f",
+    "domain": "Weather",
+    "description": "f. Tornadoes",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.III.B.K1g",
+    "domain": "Weather",
+    "description": "g. Icing",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.III.B.K1h",
+    "domain": "Weather",
+    "description": "h. Hail",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.III.B.K1i",
+    "domain": "Weather",
+    "description": "i. Fog",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.III.B.K1j",
+    "domain": "Weather",
+    "description": "j. Ceiling and visibility",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.III.B.K1k",
+    "domain": "Weather",
+    "description": "k. Lightning",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.IV.A.K1",
+    "domain": "Loading and Performance",
+    "description": "General loading and performance, including:",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.IV.A.K1a",
+    "domain": "Loading and Performance",
+    "description": "a. Effects of loading changes",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.IV.A.K1b",
+    "domain": "Loading and Performance",
+    "description": "b. Balance, stability, and center of gravity",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.IV.A.K2",
+    "domain": "Loading and Performance",
+    "description": "Importance and use of performance data to calculate the effect on the aircraft’s performance of an",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.A.K1",
+    "domain": "Operations",
+    "description": "Airport operations with and without an operating control tower.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.A.K2",
+    "domain": "Operations",
+    "description": "The description and use of a Common Traffic Advisory Frequency (CTAF) to monitor manned",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.A.K3",
+    "domain": "Operations",
+    "description": "Recommended traffic advisory procedures used by manned aircraft pilots such as self-announcing of",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.A.K4",
+    "domain": "Operations",
+    "description": "Aeronautical advisory communication station (UNICOM) and associated communication",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.A.K5",
+    "domain": "Operations",
+    "description": "Automatic Terminal Information Service (ATIS).",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.A.K6",
+    "domain": "Operations",
+    "description": "Aircraft call signs and registration numbers.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.A.K7",
+    "domain": "Operations",
+    "description": "The phonetic alphabet.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.A.K8",
+    "domain": "Operations",
+    "description": "Phraseology: altitudes, directions, speed, and time.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.B.K1",
+    "domain": "Operations",
+    "description": "Types of airports such as towered, uncontrolled towered, heliport, and seaplane bases.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.B.K2",
+    "domain": "Operations",
+    "description": "ATC towers, such as ensuring the remote pilot can monitor and interpret ATC communications",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.B.K3",
+    "domain": "Operations",
+    "description": "Runway markings and signage.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.B.K4",
+    "domain": "Operations",
+    "description": "Traffic patterns used by manned aircraft pilots.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.B.K5",
+    "domain": "Operations",
+    "description": "Security Identification Display Areas (SIDA).",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.B.K6",
+    "domain": "Operations",
+    "description": "Sources for airport data.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.B.K6a",
+    "domain": "Operations",
+    "description": "a. Aeronautical charts",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.B.K6b",
+    "domain": "Operations",
+    "description": "b. Chart Supplements",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.B.K7",
+    "domain": "Operations",
+    "description": "Avoiding bird and wildlife hazards and reporting collisions between aircraft and wildlife.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.B.K8",
+    "domain": "Operations",
+    "description": "Airport and seaplane base lighting.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.C.K1",
+    "domain": "Operations",
+    "description": "Emergency planning and communication.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.C.K2",
+    "domain": "Operations",
+    "description": "Characteristics and potential hazards of lithium batteries.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.C.K2a",
+    "domain": "Operations",
+    "description": "a. Safe transportation such as proper inspection and handling",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.C.K2b",
+    "domain": "Operations",
+    "description": "b. Safe charging",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.C.K2c",
+    "domain": "Operations",
+    "description": "c. Safe usage",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.C.K2d",
+    "domain": "Operations",
+    "description": "d. Risks of fires involving lithium batteries",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.C.K3",
+    "domain": "Operations",
+    "description": "Loss of aircraft control link and fly-aways.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.C.K4",
+    "domain": "Operations",
+    "description": "Loss of Global Positioning System (GPS) signal during flight and potential consequences.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.C.K5",
+    "domain": "Operations",
+    "description": "Frequency spectrums and associated limitations.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.C.K6",
+    "domain": "Operations",
+    "description": "Procedures for operations over people.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.C.K7",
+    "domain": "Operations",
+    "description": "Procedures for operations at night.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.D.K1",
+    "domain": "Operations",
+    "description": "Aeronautical decision-making (ADM).",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.D.K1a",
+    "domain": "Operations",
+    "description": "a. Effective team communication",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.D.K1b",
+    "domain": "Operations",
+    "description": "b. Task management",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.D.K2",
+    "domain": "Operations",
+    "description": "Crew Resource Management (CRM).",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.D.K3",
+    "domain": "Operations",
+    "description": "Situational awareness.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.D.K4",
+    "domain": "Operations",
+    "description": "Hazardous attitudes.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.D.K5",
+    "domain": "Operations",
+    "description": "Hazard identification and risk assessment.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.E.K1",
+    "domain": "Operations",
+    "description": "Physiological considerations and their effects on safety such as dehydration and heatstroke.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.E.K2",
+    "domain": "Operations",
+    "description": "Drug and alcohol use.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.E.K3",
+    "domain": "Operations",
+    "description": "Prescription and over-the-counter medication.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.E.K4",
+    "domain": "Operations",
+    "description": "Hyperventilation.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.E.K5",
+    "domain": "Operations",
+    "description": "Stress and fatigue.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.E.K6",
+    "domain": "Operations",
+    "description": "Factors affecting vision.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.E.K7",
+    "domain": "Operations",
+    "description": "Fitness for flight.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.E.K8",
+    "domain": "Operations",
+    "description": "Physiological aspects of night operation.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.E.K9",
+    "domain": "Operations",
+    "description": "Night illusions.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.F.K1",
+    "domain": "Operations",
+    "description": "Basic maintenance.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.F.K2",
+    "domain": "Operations",
+    "description": "Preflight inspection.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.F.K3",
+    "domain": "Operations",
+    "description": "Techniques to mitigate mechanical failures of all elements used in sUAS operations such as the battery",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.F.K4",
+    "domain": "Operations",
+    "description": "Appropriate record keeping.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.F.K5",
+    "domain": "Operations",
+    "description": "Persons that may perform maintenance on an sUAS.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.F.K6",
+    "domain": "Operations",
+    "description": "Preflight inspection for night operations.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  },
+  {
+    "code": "UA.V.F.K7",
+    "domain": "Operations",
+    "description": "Manufacturer's Declaration of Compliance for Category 2 and 3 operations.",
+    "sourceId": "faa-acs-10b",
+    "lastVerified": "2026-08-07"
+  }
+]

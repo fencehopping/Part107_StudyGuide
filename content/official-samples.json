@@ -1,0 +1,1336 @@
+[
+  {
+    "id": "faa-sample-01",
+    "number": 1,
+    "stem": "What are characteristics of a moist, unstable air mass?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "Turbulence and showery precipitation."
+      },
+      {
+        "id": "c2",
+        "text": "Poor visibility and smooth air."
+      },
+      {
+        "id": "c3",
+        "text": "Haze and smoke."
+      }
+    ],
+    "correctChoiceId": "c1",
+    "acsCodes": [
+      "UA.III.B.K1d"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 1, pages 2-2",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-02",
+    "number": 2,
+    "stem": "According to 14 CFR part 107, how may a remote pilot operate an unmanned aircraft in Class C airspace?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "The remote pilot must have prior authorization from the Air Traffic Control (ATC) facility having jurisdiction over that airspace."
+      },
+      {
+        "id": "c2",
+        "text": "The remote pilot must monitor the Air Traffic Control (ATC) frequency from launch to recovery."
+      },
+      {
+        "id": "c3",
+        "text": "The remote pilot must contact the Air Traffic Control (ATC) facility after launching the unmanned aircraft."
+      }
+    ],
+    "correctChoiceId": "c1",
+    "acsCodes": [
+      "UA.I.B.K16"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 2, pages 2-2",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-03",
+    "number": 3,
+    "stem": "According to 14 CFR part 107 the remote pilot in command (PIC) of a small unmanned aircraft planning to operate within Class C airspace",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "must use a visual observer."
+      },
+      {
+        "id": "c2",
+        "text": "is required to file a flight plan."
+      },
+      {
+        "id": "c3",
+        "text": "is required to receive ATC authorization."
+      }
+    ],
+    "correctChoiceId": "c3",
+    "acsCodes": [
+      "UA.II.A.K1b"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 3, pages 2-2",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-04",
+    "number": 4,
+    "stem": "What effect does high density altitude have on the efficiency of a UA propeller?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "Propeller efficiency is increased."
+      },
+      {
+        "id": "c2",
+        "text": "Propeller efficiency is decreased."
+      },
+      {
+        "id": "c3",
+        "text": "Density altitude does not affect propeller efficiency."
+      }
+    ],
+    "correctChoiceId": "c2",
+    "acsCodes": [
+      "UA.III.B.K1a"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 4, pages 2-2",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-05",
+    "number": 5,
+    "stem": "(Refer to FAA-CT-8080-2H, Figure 22, area 2.) At Coeur D`Alene which frequency should be used as a Common Traffic Advisory Frequency (CTAF) to monitor airport traffic?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "122.05 MHz."
+      },
+      {
+        "id": "c2",
+        "text": "135.075 MHz."
+      },
+      {
+        "id": "c3",
+        "text": "122.8 MHz."
+      }
+    ],
+    "correctChoiceId": "c3",
+    "acsCodes": [
+      "UA.V.B.K6a"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 5, pages 2-2",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-06",
+    "number": 6,
+    "stem": "Which technique should a remote pilot use to scan for traffic? A remote pilot should",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "systematically focus on different segments of the sky for short intervals."
+      },
+      {
+        "id": "c2",
+        "text": "concentrate on relative movement detected in the peripheral vision area."
+      },
+      {
+        "id": "c3",
+        "text": "continuously scan the sky from right to left."
+      }
+    ],
+    "correctChoiceId": "c1",
+    "acsCodes": [
+      "UA.I.B.K14a"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 6, pages 3-3",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-07",
+    "number": 7,
+    "stem": "(Refer to FAA-CT-8080-2H, Figure 2.) If an unmanned airplane weighs 33 pounds, what approximate weight would the airplane structure be required to support during a 30° banked turn while maintaining altitude?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "34 pounds."
+      },
+      {
+        "id": "c2",
+        "text": "47 pounds."
+      },
+      {
+        "id": "c3",
+        "text": "38 pounds."
+      }
+    ],
+    "correctChoiceId": "c3",
+    "acsCodes": [
+      "UA.IV.A.K1a"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 7, pages 3-3",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-08",
+    "number": 8,
+    "stem": "(Refer to FAA-CT-8080-2H, Figure 23, area 3.) What is the floor of the Savannah Class C airspace at the shelf area (outer circle)?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "1,300 feet AGL."
+      },
+      {
+        "id": "c2",
+        "text": "1,300 feet MSL."
+      },
+      {
+        "id": "c3",
+        "text": "1,700 feet MSL."
+      }
+    ],
+    "correctChoiceId": "c2",
+    "acsCodes": [
+      "UA.II.A.K1b"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 8, pages 3-3",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-09",
+    "number": 9,
+    "stem": "(Refer to FAA-CT-8080-2H, Figure 20, area 3.) With ATC authorization, you are operating your small unmanned aircraft approximately 4 SM southeast of Elizabeth City Regional Airport (ECG). What hazard is indicated to be in that area?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "High density military operations in the vicinity."
+      },
+      {
+        "id": "c2",
+        "text": "Unmarked balloon on a cable up to 3,008 feet AGL."
+      },
+      {
+        "id": "c3",
+        "text": "Unmarked balloon on a cable up to 3,008 feet MSL."
+      }
+    ],
+    "correctChoiceId": "c3",
+    "acsCodes": [
+      "UA.V.B.K6a"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 9, pages 3-3",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-10",
+    "number": 10,
+    "stem": "(Refer to FAA-CT-8080-2H, Figure 21.) You have been hired by a farmer to use your small UA to inspect his crops. The area that you are to survey is in the Devil`s Lake West MOA, east of area 2. How would you find out if the MOA is active?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "Refer to the chart legend."
+      },
+      {
+        "id": "c2",
+        "text": "This information is available in the Small UAS database."
+      },
+      {
+        "id": "c3",
+        "text": "Refer to the Military Operations Directory."
+      }
+    ],
+    "correctChoiceId": "c1",
+    "acsCodes": [
+      "UA.II.A.K2"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 10, pages 3-3",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-11",
+    "number": 11,
+    "stem": "The most comprehensive information on a given airport is provided by",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "the Chart Supplements U.S. (formerly Airport Facility Directory)."
+      },
+      {
+        "id": "c2",
+        "text": "Notices to Airmen (NOTAMS)."
+      },
+      {
+        "id": "c3",
+        "text": "Terminal Area Chart (TAC)."
+      }
+    ],
+    "correctChoiceId": "c1",
+    "acsCodes": [
+      "UA.V.B.K6b"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 11, pages 4-4",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-12",
+    "number": 12,
+    "stem": "Identify the hazardous attitude or characteristic a remote pilot displays while taking risks in order to impress others?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "Impulsivity."
+      },
+      {
+        "id": "c2",
+        "text": "Invulnerability."
+      },
+      {
+        "id": "c3",
+        "text": "Macho."
+      }
+    ],
+    "correctChoiceId": "c3",
+    "acsCodes": [
+      "UA.V.D.K4"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 12, pages 4-4",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-13",
+    "number": 13,
+    "stem": "(Refer to FAA-CT-8080-2H, Figure 26, area 4.) You have been hired to inspect the tower under construction at 46.9N and 98.6W, near Jamestown Regional (JMS). What must you receive prior to flying your unmanned aircraft in this area?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "Authorization from the military."
+      },
+      {
+        "id": "c2",
+        "text": "Authorization from ATC."
+      },
+      {
+        "id": "c3",
+        "text": "Authorization from the National Park Service."
+      }
+    ],
+    "correctChoiceId": "c2",
+    "acsCodes": [
+      "UA.V.B.K6a"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 13, pages 4-4",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-14",
+    "number": 14,
+    "stem": "(Refer to FAA-CT-8080-2H, Figure 20, area 5.) How would a remote PIC \"CHECK NOTAMS\" as noted in the CAUTION box regarding the unmarked balloon?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "By utilizing the B4UFLY mobile application."
+      },
+      {
+        "id": "c2",
+        "text": "By contacting the FAA district office."
+      },
+      {
+        "id": "c3",
+        "text": "By obtaining a briefing via an online source such as: 1800WXBrief.com."
+      }
+    ],
+    "correctChoiceId": "c3",
+    "acsCodes": [
+      "UA.II.B.K5"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 14, pages 4-4",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-15",
+    "number": 15,
+    "stem": "When adapting crew resource management (CRM) concepts to the operation of a small UA, CRM must be integrated into",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "the flight portion only."
+      },
+      {
+        "id": "c2",
+        "text": "all phases of the operation."
+      },
+      {
+        "id": "c3",
+        "text": "the communications only."
+      }
+    ],
+    "correctChoiceId": "c2",
+    "acsCodes": [
+      "UA.V.D.K2"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 15, pages 4-4",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-16",
+    "number": 16,
+    "stem": "You have been hired as a remote pilot by a local TV news station to film breaking news with a small UA. You expressed a safety concern and the station manager has instructed you to `fly first, ask questions later.` What type of hazardous attitude does this attitude represent?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "Machismo."
+      },
+      {
+        "id": "c2",
+        "text": "Invulnerability."
+      },
+      {
+        "id": "c3",
+        "text": "Impulsivity."
+      }
+    ],
+    "correctChoiceId": "c3",
+    "acsCodes": [
+      "UA.V.D.K4"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 16, pages 5-5",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-17",
+    "number": 17,
+    "stem": "A local TV station has hired a remote pilot to operate their small UA to cover news stories. The remote pilot has had multiple near misses with obstacles on the ground and two small UAS accidents. What would be a solution for the news station to improve their operating safety culture?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "The news station should implement a policy of no more than five crashes/incidents within 6 months."
+      },
+      {
+        "id": "c2",
+        "text": "The news station does not need to make any changes; there are times that an accident is unavoidable."
+      },
+      {
+        "id": "c3",
+        "text": "The news station should recognize hazardous attitudes and situations and develop standard operating procedures that emphasize safety."
+      }
+    ],
+    "correctChoiceId": "c3",
+    "acsCodes": [
+      "UA.V.D.K1"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 17, pages 5-5",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-18",
+    "number": 18,
+    "stem": "(Refer to FAA-CT-8080-2H, Figure 26, area 2.) While monitoring the Cooperstown CTAF you hear an aircraft announce that they are midfield left downwind to RWY 13. Where would the aircraft be relative to the runway?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "The aircraft is East."
+      },
+      {
+        "id": "c2",
+        "text": "The aircraft is South."
+      },
+      {
+        "id": "c3",
+        "text": "The aircraft is West."
+      }
+    ],
+    "correctChoiceId": "c1",
+    "acsCodes": [
+      "UA.V.A.K3"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 18, pages 5-5",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-19",
+    "number": 19,
+    "stem": "To avoid a possible collision with a manned airplane, you estimate that your small UA climbed to an altitude greater than 600 feet AGL. To whom must you report the deviation?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "Air Traffic Control."
+      },
+      {
+        "id": "c2",
+        "text": "The National Transportation Safety Board."
+      },
+      {
+        "id": "c3",
+        "text": "Upon request of the Federal Aviation Administration."
+      }
+    ],
+    "correctChoiceId": "c3",
+    "acsCodes": [
+      "UA.V.C.K1"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 19, pages 5-5",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-20",
+    "number": 20,
+    "stem": "When operating an unmanned airplane, the remote pilot should consider that the load factor on the wings may be increased any time",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "the CG is shifted rearward to the aft CG limit."
+      },
+      {
+        "id": "c2",
+        "text": "the airplane is subjected to maneuvers other than straight-and-level flight."
+      },
+      {
+        "id": "c3",
+        "text": "the gross weight is reduced."
+      }
+    ],
+    "correctChoiceId": "c2",
+    "acsCodes": [
+      "UA.IV.A.K1a"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 20, pages 5-5",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-21",
+    "number": 21,
+    "stem": "A stall occurs when the smooth airflow over the unmanned airplane`s wing is disrupted and the lift degenerates rapidly. This is caused when the wing",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "exceeds the maximum speed."
+      },
+      {
+        "id": "c2",
+        "text": "exceeds maximum allowable operating weight."
+      },
+      {
+        "id": "c3",
+        "text": "exceeds its critical angle of attack."
+      }
+    ],
+    "correctChoiceId": "c3",
+    "acsCodes": [
+      "UA.IV.A.K1b"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 21, pages 6-6",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-22",
+    "number": 22,
+    "stem": "Safety is an important element for a remote pilot to consider prior to operating an unmanned aircraft system. To prevent the final \"link\" in the accident chain, a remote pilot must consider which methodology?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "Crew Resource Management."
+      },
+      {
+        "id": "c2",
+        "text": "Safety Management System."
+      },
+      {
+        "id": "c3",
+        "text": "Risk Management."
+      }
+    ],
+    "correctChoiceId": "c3",
+    "acsCodes": [
+      "UA.V.D.K1"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 22, pages 6-6",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-23",
+    "number": 23,
+    "stem": "You are a remote pilot for a co-op energy service provider. You are to use your UA to inspect power lines in a remote area 15 hours away from your home office. After the drive, fatigue impacts your abilities to complete your assignment on time. Fatigue can be recognized",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "easily by an experienced pilot."
+      },
+      {
+        "id": "c2",
+        "text": "as being in an impaired state."
+      },
+      {
+        "id": "c3",
+        "text": "by an ability to overcome sleep deprivation."
+      }
+    ],
+    "correctChoiceId": "c2",
+    "acsCodes": [
+      "UA.V.E.K5"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 23, pages 6-6",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-24",
+    "number": 24,
+    "stem": "(Refer to FAA-CT-8080-2H, Figure 21.) What airport is located approximately 47 (degrees) 40 (minutes) N latitude and 101 (degrees) 26 (minutes) W longitude?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "Mercer County Regional Airport."
+      },
+      {
+        "id": "c2",
+        "text": "Semshenko Airport."
+      },
+      {
+        "id": "c3",
+        "text": "Garrison Airport."
+      }
+    ],
+    "correctChoiceId": "c3",
+    "acsCodes": [
+      "UA.V.B.K6a"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 24, pages 6-6",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-25",
+    "number": 25,
+    "stem": "(Refer to FAA-CT-8080-2H, Figure 12.) What are the current conditions for Chicago Midway Airport (KMDW)?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "Sky 700 feet overcast, visibility 1-1/2SM, rain."
+      },
+      {
+        "id": "c2",
+        "text": "Sky 7,000 feet overcast, visibility 1-1/2SM, heavy rain."
+      },
+      {
+        "id": "c3",
+        "text": "Sky 700 feet overcast, visibility 11, occasionally 2SM, with rain."
+      }
+    ],
+    "correctChoiceId": "c1",
+    "acsCodes": [
+      "UA.III.A.K2"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 25, pages 6-6",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-26",
+    "number": 26,
+    "stem": "(Refer to FAA-CT-8080-2H, Figure 12.) The wind direction and velocity at KJFK is from",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "180° true at 4 knots."
+      },
+      {
+        "id": "c2",
+        "text": "180° magnetic at 4 knots."
+      },
+      {
+        "id": "c3",
+        "text": "040° true at 18 knots."
+      }
+    ],
+    "correctChoiceId": "c1",
+    "acsCodes": [
+      "UA.III.A.K2"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 26, pages 7-7",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-27",
+    "number": 27,
+    "stem": "According to 14 CFR part 107, what is required to operate a small UA within 30 minutes after official sunset?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "Use of anti-collision lights."
+      },
+      {
+        "id": "c2",
+        "text": "Must be operated in a rural area."
+      },
+      {
+        "id": "c3",
+        "text": "Use of a transponder."
+      }
+    ],
+    "correctChoiceId": "c1",
+    "acsCodes": [
+      "UA.I.B.K9"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 27, pages 7-7",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-28",
+    "number": 28,
+    "stem": "To ensure that the unmanned aircraft center of gravity (CG) limits are not exceeded, follow the aircraft loading instructions specified in the",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "Pilot`s Operating Handbook or UAS Flight Manual."
+      },
+      {
+        "id": "c2",
+        "text": "Aeronautical Information Manual (AIM)."
+      },
+      {
+        "id": "c3",
+        "text": "Aircraft Weight and Balance Handbook."
+      }
+    ],
+    "correctChoiceId": "c1",
+    "acsCodes": [
+      "UA.IV.A.K1b"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 28, pages 7-7",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-29",
+    "number": 29,
+    "stem": "According to 14 CFR part 107, who is responsible for determining the performance of a small unmanned aircraft?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "Remote pilot-in-command."
+      },
+      {
+        "id": "c2",
+        "text": "Manufacturer."
+      },
+      {
+        "id": "c3",
+        "text": "Owner or operator."
+      }
+    ],
+    "correctChoiceId": "c1",
+    "acsCodes": [
+      "UA.I.B.K20"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 29, pages 7-7",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-30",
+    "number": 30,
+    "stem": "(Refer to FAA-CT-8080-2H, Figure 59, area 2.) The chart shows a gray line with \"VR1667, VR1617, VR1638, and VR1668.\" Could this area present a hazard to the operations of a small UA?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "No, all operations will be above 400 feet."
+      },
+      {
+        "id": "c2",
+        "text": "Yes, this is a Military Training Route from the surface to 1,500 feet AGL."
+      },
+      {
+        "id": "c3",
+        "text": "Yes, the defined route provides traffic separation to manned aircraft."
+      }
+    ],
+    "correctChoiceId": "c2",
+    "acsCodes": [
+      "UA.II.A.K2"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 30, pages 7-7",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-31",
+    "number": 31,
+    "stem": "(Refer to FAA-CT-8080-2H, Figure 26.) What does the line of latitude at area 4 measure?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "The degrees of latitude east and west of the Prime Meridian."
+      },
+      {
+        "id": "c2",
+        "text": "The degrees of latitude north and south of the equator."
+      },
+      {
+        "id": "c3",
+        "text": "The degrees of latitude east and west of the line that passes through Greenwich, England."
+      }
+    ],
+    "correctChoiceId": "c2",
+    "acsCodes": [
+      "UA.V.B.K6a"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 31, pages 8-8",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-32",
+    "number": 32,
+    "stem": "Under what condition should the operator of a small UA establish scheduled maintenance protocol?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "When the manufacturer does not provide a maintenance schedule."
+      },
+      {
+        "id": "c2",
+        "text": "UAS does not need a required maintenance schedule."
+      },
+      {
+        "id": "c3",
+        "text": "When the FAA requires you to, following an accident."
+      }
+    ],
+    "correctChoiceId": "c1",
+    "acsCodes": [
+      "UA.V.F.K1"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 32, pages 8-8",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-33",
+    "number": 33,
+    "stem": "According to 14 CFR part 107, the responsibility to inspect the small UAS to ensure it is in a safe operating condition rests with the",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "remote pilot-in-command."
+      },
+      {
+        "id": "c2",
+        "text": "visual observer."
+      },
+      {
+        "id": "c3",
+        "text": "owner of the small UAS."
+      }
+    ],
+    "correctChoiceId": "c1",
+    "acsCodes": [
+      "UA.V.F.K2"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 33, pages 8-8",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-34",
+    "number": 34,
+    "stem": "According to 14 CFR part 48, when would a small UA owner not be permitted to register it?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "If the owner is less than 13 years of age."
+      },
+      {
+        "id": "c2",
+        "text": "All persons must register their small UA."
+      },
+      {
+        "id": "c3",
+        "text": "If the owner does not have a valid United States driver`s license."
+      }
+    ],
+    "correctChoiceId": "c1",
+    "acsCodes": [
+      "UA.I.B.K1"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 34, pages 8-8",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-35",
+    "number": 35,
+    "stem": "According to 14 CFR part 48, when must a person register a small UA with the Federal Aviation Administration?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "All civilian small UAs weighing greater than .55 pounds must be registered regardless of its intended use."
+      },
+      {
+        "id": "c2",
+        "text": "When the small UA is used for any purpose other than as a model aircraft."
+      },
+      {
+        "id": "c3",
+        "text": "Only when the operator will be paid for commercial services."
+      }
+    ],
+    "correctChoiceId": "c1",
+    "acsCodes": [
+      "UA.I.B.K1"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 35, pages 8-8",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-36",
+    "number": 36,
+    "stem": "Which is true regarding the presence of alcohol within the human body?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "A small amount of alcohol increases vision acuity."
+      },
+      {
+        "id": "c2",
+        "text": "Consuming an equal amount of water will increase the destruction of alcohol and alleviate a hangover."
+      },
+      {
+        "id": "c3",
+        "text": "Judgment and decision-making abilities can be adversely affected by even small amounts of alcohol."
+      }
+    ],
+    "correctChoiceId": "c3",
+    "acsCodes": [
+      "UA.V.E.K2"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 36, pages 9-9",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-37",
+    "number": 37,
+    "stem": "When using a small UA in a commercial operation, who is responsible for briefing the participants about emergency procedures?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "The FAA inspector-in-charge."
+      },
+      {
+        "id": "c2",
+        "text": "The lead visual observer."
+      },
+      {
+        "id": "c3",
+        "text": "The remote PIC."
+      }
+    ],
+    "correctChoiceId": "c3",
+    "acsCodes": [
+      "UA.V.C.K1"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 37, pages 9-9",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-38",
+    "number": 38,
+    "stem": "What are the characteristics of stable air?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "Good visibility and steady precipitation."
+      },
+      {
+        "id": "c2",
+        "text": "Poor visibility and steady precipitation."
+      },
+      {
+        "id": "c3",
+        "text": "Poor visibility and intermittent precipitation."
+      }
+    ],
+    "correctChoiceId": "c2",
+    "acsCodes": [
+      "UA.III.B.K1c"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 38, pages 9-9",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-39",
+    "number": 39,
+    "stem": "You have received an outlook briefing from flight service through 1800wxbrief.com. The briefing indicates you can expect a low-level temperature inversion with high relative humidity. What weather conditions would you expect?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "Smooth air, poor visibility, fog, haze, or low clouds."
+      },
+      {
+        "id": "c2",
+        "text": "Light wind shear, poor visibility, haze, and light rain."
+      },
+      {
+        "id": "c3",
+        "text": "Turbulent air, poor visibility, fog, low stratus type clouds, and showery precipitation."
+      }
+    ],
+    "correctChoiceId": "c1",
+    "acsCodes": [
+      "UA.III.B.K1j"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 39, pages 9-9",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-40",
+    "number": 40,
+    "stem": "When may a remote pilot reduce the intensity of an aircraft’s lights during a night flight?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "At no time may the lights of an sUAS be reduced in intensity at night."
+      },
+      {
+        "id": "c2",
+        "text": "When a manned aircraft is in the vicinity of the sUAS."
+      },
+      {
+        "id": "c3",
+        "text": "When it is in the interest of safety to dim the aircraft's lights."
+      }
+    ],
+    "correctChoiceId": "c3",
+    "acsCodes": [
+      "UA.I.B.K25"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 40, pages 9-9",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-41",
+    "number": 41,
+    "stem": "What must a person, who is manipulating the controls of a small unmanned aircraft, do if the standard remote identification fails during a flight?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "Land the aircraft as soon as practicable."
+      },
+      {
+        "id": "c2",
+        "text": "Notify the nearest FAA Air Traffic facility."
+      },
+      {
+        "id": "c3",
+        "text": "Activate the aircraft’s navigation lights."
+      }
+    ],
+    "correctChoiceId": "c1",
+    "acsCodes": [
+      "UA.I.F.K1"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 41, pages 10-10",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-42",
+    "number": 42,
+    "stem": "Where must a small unmanned aircraft’s serial number be listed when using either standard remote identification or a broadcast module?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "The aircraft’s Document of Compliance."
+      },
+      {
+        "id": "c2",
+        "text": "The manufacturer’s Method of Compliance."
+      },
+      {
+        "id": "c3",
+        "text": "The Certificate of Aircraft Registration."
+      }
+    ],
+    "correctChoiceId": "c3",
+    "acsCodes": [
+      "UA.I.B.K1"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 42, pages 10-10",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-43",
+    "number": 43,
+    "stem": "When preparing for a night flight, what should an sUAS pilot be aware of after assembling and conducting a preflight of an aircraft while using a bright flashlight or work light?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "Once adapted to darkness, a persons eyes are relatively immune to bright lights."
+      },
+      {
+        "id": "c2",
+        "text": "It takes approximately 30 minutes for a persons eyes to fully adapt to darkness."
+      },
+      {
+        "id": "c3",
+        "text": "The person should use a flash light equipped with LED lights to facilitate their night vision."
+      }
+    ],
+    "correctChoiceId": "c2",
+    "acsCodes": [
+      "UA.V.E.K8"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 43, pages 10-10",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-44",
+    "number": 44,
+    "stem": "To conduct Category 1 operations, a remote pilot in command must use a small unmanned aircraft that weighs",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "0.55 pounds or less."
+      },
+      {
+        "id": "c2",
+        "text": "0.65 pounds or less."
+      },
+      {
+        "id": "c3",
+        "text": "0.75 pounds or less."
+      }
+    ],
+    "correctChoiceId": "c1",
+    "acsCodes": [
+      "UA.I.E.K3a"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 44, pages 10-10",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-45",
+    "number": 45,
+    "stem": "Which Category of small unmanned aircraft must have an airworthiness certificate issued by the FAA?",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "4."
+      },
+      {
+        "id": "c2",
+        "text": "3."
+      },
+      {
+        "id": "c3",
+        "text": "2."
+      }
+    ],
+    "correctChoiceId": "c1",
+    "acsCodes": [
+      "UA.I.E.K3d"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 45, pages 10-10",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  },
+  {
+    "id": "faa-sample-46",
+    "number": 46,
+    "stem": "Your surveying company is a title sponsor for a race team at the Indianapolis 500. To promote your new aerial surveying department, you decide to video part of the race using a small UA. The FAA has issued a Temporary Flight Restriction (TFR) for the race in the area you plan to fly. In this situation",
+    "choices": [
+      {
+        "id": "c1",
+        "text": "you may fly your drone in the TFR since your company is sponsoring a team at the race."
+      },
+      {
+        "id": "c2",
+        "text": "the TFR applies to all aircraft; you may not fly in the area without a Certificate of Waiver or Authorization."
+      },
+      {
+        "id": "c3",
+        "text": "flying your drone is allowed if you notify all non-participating people of the closed course UA operation."
+      }
+    ],
+    "correctChoiceId": "c2",
+    "acsCodes": [
+      "UA.II.A.K3"
+    ],
+    "sourceId": "faa-uag-samples-2021",
+    "sourceLocator": "question 46, pages 11-11",
+    "label": "Official FAA Sample",
+    "lastVerified": "2026-08-07",
+    "version": 1,
+    "scoringEligible": true
+  }
+]

@@ -1,0 +1,2476 @@
+{
+  "generatedAt": "2026-08-07",
+  "authorityOrder": [
+    "current regulations",
+    "current ACS",
+    "active FAA guidance",
+    "official testing advisories",
+    "FAA handbooks"
+  ],
+  "facts": [
+    {
+      "id": "fact-ua-i-a-k1",
+      "acsCode": "UA.I.A.K1",
+      "domain": "Regulations",
+      "fact": "Applicability of 14 CFR part 107 to small unmanned aircraft operations.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.A.K1"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-a-k2",
+      "acsCode": "UA.I.A.K2",
+      "domain": "Regulations",
+      "fact": "Definitions used in 14 CFR part 107.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.A.K2"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-a-k3",
+      "acsCode": "UA.I.A.K3",
+      "domain": "Regulations",
+      "fact": "The ramifications of falsification, reproduction, or alteration of a certificate, rating, authorization,",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.A.K3"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-a-k4",
+      "acsCode": "UA.I.A.K4",
+      "domain": "Regulations",
+      "fact": "Accident reporting.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.A.K4"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-a-k5",
+      "acsCode": "UA.I.A.K5",
+      "domain": "Regulations",
+      "fact": "Inspection, testing, and demonstration of compliance.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.A.K5"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-a-k6",
+      "acsCode": "UA.I.A.K6",
+      "domain": "Regulations",
+      "fact": "Multiple category sUAS.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.A.K6"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-a-k7",
+      "acsCode": "UA.I.A.K7",
+      "domain": "Regulations",
+      "fact": "Record retention.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.A.K7"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-a-k8",
+      "acsCode": "UA.I.A.K8",
+      "domain": "Regulations",
+      "fact": "Previously manufactured sUAS.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.A.K8"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k1",
+      "acsCode": "UA.I.B.K1",
+      "domain": "Regulations",
+      "fact": "Registration requirements for sUAS.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K1"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k2",
+      "acsCode": "UA.I.B.K2",
+      "domain": "Regulations",
+      "fact": "Requirement for the sUAS to be in a condition for safe operation.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K2"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k3",
+      "acsCode": "UA.I.B.K3",
+      "domain": "Regulations",
+      "fact": "Medical condition(s) that would interfere with safe operation of an sUAS.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K3"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k4",
+      "acsCode": "UA.I.B.K4",
+      "domain": "Regulations",
+      "fact": "Responsibility and authority of the remote PIC.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K4"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k4a",
+      "acsCode": "UA.I.B.K4a",
+      "domain": "Regulations",
+      "fact": "a. Allowing a person other than the remote PIC to manipulate the flight controls",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K4a"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k5",
+      "acsCode": "UA.I.B.K5",
+      "domain": "Regulations",
+      "fact": "Regulatory deviation and reporting requirements for in-flight emergencies.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K5"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k6",
+      "acsCode": "UA.I.B.K6",
+      "domain": "Regulations",
+      "fact": "Hazardous operations.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K6"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k6a",
+      "acsCode": "UA.I.B.K6a",
+      "domain": "Regulations",
+      "fact": "a. Careless or reckless",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K6a"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k6b",
+      "acsCode": "UA.I.B.K6b",
+      "domain": "Regulations",
+      "fact": "b. Dropping an object",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K6b"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k7",
+      "acsCode": "UA.I.B.K7",
+      "domain": "Regulations",
+      "fact": "Operating from a moving aircraft or moving land- or water-borne vehicle.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K7"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k8",
+      "acsCode": "UA.I.B.K8",
+      "domain": "Regulations",
+      "fact": "Alcohol or drugs and the provisions on prohibition of use.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K8"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k9",
+      "acsCode": "UA.I.B.K9",
+      "domain": "Regulations",
+      "fact": "Daylight operations.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K9"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k10",
+      "acsCode": "UA.I.B.K10",
+      "domain": "Regulations",
+      "fact": "Visual line of sight (VLOS) aircraft operations.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K10"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k11",
+      "acsCode": "UA.I.B.K11",
+      "domain": "Regulations",
+      "fact": "Requirements when a visual observer is used.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K11"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k12",
+      "acsCode": "UA.I.B.K12",
+      "domain": "Regulations",
+      "fact": "Prohibition of operating multiple sUAS.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K12"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k13",
+      "acsCode": "UA.I.B.K13",
+      "domain": "Regulations",
+      "fact": "Prohibition of carrying hazardous material.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K13"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k14",
+      "acsCode": "UA.I.B.K14",
+      "domain": "Regulations",
+      "fact": "Staying safely away from other aircraft and right-of-way rules.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K14"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k14a",
+      "acsCode": "UA.I.B.K14a",
+      "domain": "Regulations",
+      "fact": "a. See and avoid other aircraft and other potential hazard considerations of the remote PIC",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K14a"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k15",
+      "acsCode": "UA.I.B.K15",
+      "domain": "Regulations",
+      "fact": "Operations over human beings (Refer to Area of Operation I, Task E).",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K15"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k16",
+      "acsCode": "UA.I.B.K16",
+      "domain": "Regulations",
+      "fact": "Prior authorization required for operation in certain airspace.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K16"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k17",
+      "acsCode": "UA.I.B.K17",
+      "domain": "Regulations",
+      "fact": "Operating in the vicinity of airports.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K17"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k18",
+      "acsCode": "UA.I.B.K18",
+      "domain": "Regulations",
+      "fact": "Operating in prohibited or restricted areas.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K18"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k19",
+      "acsCode": "UA.I.B.K19",
+      "domain": "Regulations",
+      "fact": "Flight restrictions in the proximity of certain areas designated by notice to airmen (NOTAM).",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K19"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k20",
+      "acsCode": "UA.I.B.K20",
+      "domain": "Regulations",
+      "fact": "Preflight familiarization, inspection, and actions for aircraft operations.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K20"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k21",
+      "acsCode": "UA.I.B.K21",
+      "domain": "Regulations",
+      "fact": "Operating limitations for sUAS.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K21"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k21a",
+      "acsCode": "UA.I.B.K21a",
+      "domain": "Regulations",
+      "fact": "a. Maximum groundspeed",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K21a"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k21b",
+      "acsCode": "UA.I.B.K21b",
+      "domain": "Regulations",
+      "fact": "b. Altitude limitations",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K21b"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k21c",
+      "acsCode": "UA.I.B.K21c",
+      "domain": "Regulations",
+      "fact": "c. Minimum visibility",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K21c"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k21d",
+      "acsCode": "UA.I.B.K21d",
+      "domain": "Regulations",
+      "fact": "d. Cloud clearance requirements",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K21d"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k22",
+      "acsCode": "UA.I.B.K22",
+      "domain": "Regulations",
+      "fact": "Requirements for a Remote Pilot Certificate with an sUAS rating.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K22"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k23",
+      "acsCode": "UA.I.B.K23",
+      "domain": "Regulations",
+      "fact": "Automated operations.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K23"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k24",
+      "acsCode": "UA.I.B.K24",
+      "domain": "Regulations",
+      "fact": "Civil twilight operations.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K24"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k25",
+      "acsCode": "UA.I.B.K25",
+      "domain": "Regulations",
+      "fact": "Night operations.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K25"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k26",
+      "acsCode": "UA.I.B.K26",
+      "domain": "Regulations",
+      "fact": "Transportation of property.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K26"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k27",
+      "acsCode": "UA.I.B.K27",
+      "domain": "Regulations",
+      "fact": "ATC transponder equipment prohibition.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K27"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-b-k28",
+      "acsCode": "UA.I.B.K28",
+      "domain": "Regulations",
+      "fact": "ADS-B Out prohibition.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.B.K28"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-c-k1",
+      "acsCode": "UA.I.C.K1",
+      "domain": "Regulations",
+      "fact": "Offenses involving alcohol or drugs.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.C.K1"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-c-k2",
+      "acsCode": "UA.I.C.K2",
+      "domain": "Regulations",
+      "fact": "The consequences of refusing to submit to a drug or alcohol test or to furnish test results.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.C.K2"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-c-k3",
+      "acsCode": "UA.I.C.K3",
+      "domain": "Regulations",
+      "fact": "The eligibility requirements for a Remote Pilot Certificate with an sUAS rating.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.C.K3"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-c-k4",
+      "acsCode": "UA.I.C.K4",
+      "domain": "Regulations",
+      "fact": "Aeronautical knowledge recency.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.C.K4"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-d-k1",
+      "acsCode": "UA.I.D.K1",
+      "domain": "Regulations",
+      "fact": "Waiver policy and requirements.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.D.K1"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-e-k1",
+      "acsCode": "UA.I.E.K1",
+      "domain": "Regulations",
+      "fact": "Remote pilot responsibilities when operating over people.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.E.K1"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-e-k2",
+      "acsCode": "UA.I.E.K2",
+      "domain": "Regulations",
+      "fact": "Operations over people at night.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.E.K2"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-e-k3",
+      "acsCode": "UA.I.E.K3",
+      "domain": "Regulations",
+      "fact": "Category of operations, including:",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.E.K3"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-e-k3a",
+      "acsCode": "UA.I.E.K3a",
+      "domain": "Regulations",
+      "fact": "a. Category 1",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.E.K3a"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-e-k3b",
+      "acsCode": "UA.I.E.K3b",
+      "domain": "Regulations",
+      "fact": "b. Category 2",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.E.K3b"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-e-k3c",
+      "acsCode": "UA.I.E.K3c",
+      "domain": "Regulations",
+      "fact": "c. Category 3",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.E.K3c"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-e-k3d",
+      "acsCode": "UA.I.E.K3d",
+      "domain": "Regulations",
+      "fact": "d. Category 4",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.E.K3d"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-e-k4",
+      "acsCode": "UA.I.E.K4",
+      "domain": "Regulations",
+      "fact": "Selecting an operational area.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.E.K4"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-e-k5",
+      "acsCode": "UA.I.E.K5",
+      "domain": "Regulations",
+      "fact": "Minimum distances from a person.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.E.K5"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-e-k6",
+      "acsCode": "UA.I.E.K6",
+      "domain": "Regulations",
+      "fact": "Operations over moving vehicles.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.E.K6"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-e-k7",
+      "acsCode": "UA.I.E.K7",
+      "domain": "Regulations",
+      "fact": "Modifications to an sUAS.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.E.K7"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-e-k8",
+      "acsCode": "UA.I.E.K8",
+      "domain": "Regulations",
+      "fact": "Closed and restricted access sites.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.E.K8"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-e-k9",
+      "acsCode": "UA.I.E.K9",
+      "domain": "Regulations",
+      "fact": "Remote Pilot operating instructions.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.E.K9"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-e-k10",
+      "acsCode": "UA.I.E.K10",
+      "domain": "Regulations",
+      "fact": "Required components and Category declaration.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.E.K10"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-e-k11",
+      "acsCode": "UA.I.E.K11",
+      "domain": "Regulations",
+      "fact": "Optional components.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.E.K11"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-e-k12",
+      "acsCode": "UA.I.E.K12",
+      "domain": "Regulations",
+      "fact": "Applicant produced, designed, or modified sUAS for operations over people.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.E.K12"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-e-k13",
+      "acsCode": "UA.I.E.K13",
+      "domain": "Regulations",
+      "fact": "Declaration of Compliance (DoC).",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.E.K13"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-e-k14",
+      "acsCode": "UA.I.E.K14",
+      "domain": "Regulations",
+      "fact": "Maintenance of an sUAS that is eligible for operations over people.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.E.K14"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-e-k15",
+      "acsCode": "UA.I.E.K15",
+      "domain": "Regulations",
+      "fact": "Means of Compliance (MoC).",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.E.K15"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-e-k16",
+      "acsCode": "UA.I.E.K16",
+      "domain": "Regulations",
+      "fact": "Impact kinetic energy.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.E.K16"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-e-k17",
+      "acsCode": "UA.I.E.K17",
+      "domain": "Regulations",
+      "fact": "Exposed rotating parts.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.E.K17"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-f-k1",
+      "acsCode": "UA.I.F.K1",
+      "domain": "Regulations",
+      "fact": "Standard remote identification.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.F.K1"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-f-k2",
+      "acsCode": "UA.I.F.K2",
+      "domain": "Regulations",
+      "fact": "Alternative remote identification.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.F.K2"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-f-k3",
+      "acsCode": "UA.I.F.K3",
+      "domain": "Regulations",
+      "fact": "Operations for aeronautical research.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.F.K3"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-f-k4",
+      "acsCode": "UA.I.F.K4",
+      "domain": "Regulations",
+      "fact": "ADS-B Out.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.F.K4"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-f-k5",
+      "acsCode": "UA.I.F.K5",
+      "domain": "Regulations",
+      "fact": "Confirmation of identification.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.F.K5"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-f-k6",
+      "acsCode": "UA.I.F.K6",
+      "domain": "Regulations",
+      "fact": "Minimum message elements broadcast for remote identification.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.F.K6"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-i-f-k7",
+      "acsCode": "UA.I.F.K7",
+      "domain": "Regulations",
+      "fact": "Product labeling.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.I.F.K7"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-a-k1",
+      "acsCode": "UA.II.A.K1",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "General airspace:",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.A.K1"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-a-k1a",
+      "acsCode": "UA.II.A.K1a",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "a. Class B controlled airspace",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.A.K1a"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-a-k1b",
+      "acsCode": "UA.II.A.K1b",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "b. Class C controlled airspace",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.A.K1b"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-a-k1c",
+      "acsCode": "UA.II.A.K1c",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "c. Class D controlled airspace",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.A.K1c"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-a-k1d",
+      "acsCode": "UA.II.A.K1d",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "d. Class E controlled airspace",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.A.K1d"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-a-k1e",
+      "acsCode": "UA.II.A.K1e",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "e. Class G uncontrolled airspace",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.A.K1e"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-a-k2",
+      "acsCode": "UA.II.A.K2",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "Special-use airspace, such as prohibited, restricted, warning areas, military operation areas, alert",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.A.K2"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-a-k3",
+      "acsCode": "UA.II.A.K3",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "Other airspace areas, such as Airport Advisory Services, Military Training Routes (MTRs), Temporary",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.A.K3"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-a-k4",
+      "acsCode": "UA.II.A.K4",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "Air Traffic Control (ATC) and the NAS.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.A.K4"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-b-k1",
+      "acsCode": "UA.II.B.K1",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "Basic weather minimums.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.B.K1"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-b-k2",
+      "acsCode": "UA.II.B.K2",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "ATC authorizations and related operating limitations.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.B.K2"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-b-k3",
+      "acsCode": "UA.II.B.K3",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "Operations near airports.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.B.K3"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-b-k4",
+      "acsCode": "UA.II.B.K4",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "Potential flight hazards.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.B.K4"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-b-k4a",
+      "acsCode": "UA.II.B.K4a",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "a. Common aircraft accident causal factors",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.B.K4a"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-b-k4b",
+      "acsCode": "UA.II.B.K4b",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "b. Avoid flight beneath unmanned balloons",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.B.K4b"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-b-k4c",
+      "acsCode": "UA.II.B.K4c",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "c. Emergency airborne inspection of other aircraft",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.B.K4c"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-b-k4d",
+      "acsCode": "UA.II.B.K4d",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "d. Precipitation static",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.B.K4d"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-b-k4e",
+      "acsCode": "UA.II.B.K4e",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "e. Light amplification by stimulated emission of radiation (laser) operations and reporting illumination",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.B.K4e"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-b-k4f",
+      "acsCode": "UA.II.B.K4f",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "f. Avoiding flight in the vicinity of thermal plumes such as smoke stacks and cooling towers",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.B.K4f"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-b-k4g",
+      "acsCode": "UA.II.B.K4g",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "g. Flying in the wire environment",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.B.K4g"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-b-k5",
+      "acsCode": "UA.II.B.K5",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "The NOTAM system, including how to obtain an established NOTAM through Flight Service.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.B.K5"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-b-k6",
+      "acsCode": "UA.II.B.K6",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "Operator equipment for night flight.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.B.K6"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-b-k7",
+      "acsCode": "UA.II.B.K7",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "Ground structures and ground structure lighting.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.B.K7"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-b-k8",
+      "acsCode": "UA.II.B.K8",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "Hazards on the ground that do not have lighting.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.B.K8"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-b-k9",
+      "acsCode": "UA.II.B.K9",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "Manned aircraft lighting.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.B.K9"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-ii-b-k10",
+      "acsCode": "UA.II.B.K10",
+      "domain": "Airspace Classification and Operating Requirements",
+      "fact": "sUAS lighting requirements.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.II.B.K10"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-iii-a-k1",
+      "acsCode": "UA.III.A.K1",
+      "domain": "Weather",
+      "fact": "Internet weather briefing and sources of weather available for flight planning purposes.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.III.A.K1"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-iii-a-k2",
+      "acsCode": "UA.III.A.K2",
+      "domain": "Weather",
+      "fact": "Aviation routine weather reports (METAR).",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.III.A.K2"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-iii-a-k3",
+      "acsCode": "UA.III.A.K3",
+      "domain": "Weather",
+      "fact": "Terminal aerodrome forecasts (TAF).",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.III.A.K3"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-iii-a-k4",
+      "acsCode": "UA.III.A.K4",
+      "domain": "Weather",
+      "fact": "Weather charts.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.III.A.K4"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-iii-a-k5",
+      "acsCode": "UA.III.A.K5",
+      "domain": "Weather",
+      "fact": "Automated surface observing systems (ASOS) and automated weather observing systems (AWOS).",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.III.A.K5"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-iii-b-k1",
+      "acsCode": "UA.III.B.K1",
+      "domain": "Weather",
+      "fact": "Weather factors and their effects on performance.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.III.B.K1"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-iii-b-k1a",
+      "acsCode": "UA.III.B.K1a",
+      "domain": "Weather",
+      "fact": "a. Density altitude",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.III.B.K1a"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-iii-b-k1b",
+      "acsCode": "UA.III.B.K1b",
+      "domain": "Weather",
+      "fact": "b. Wind and currents",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.III.B.K1b"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-iii-b-k1c",
+      "acsCode": "UA.III.B.K1c",
+      "domain": "Weather",
+      "fact": "c. Atmospheric stability, pressure, and temperature",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.III.B.K1c"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-iii-b-k1d",
+      "acsCode": "UA.III.B.K1d",
+      "domain": "Weather",
+      "fact": "d. Air masses and fronts",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.III.B.K1d"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-iii-b-k1e",
+      "acsCode": "UA.III.B.K1e",
+      "domain": "Weather",
+      "fact": "e. Thunderstorms and microbursts",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.III.B.K1e"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-iii-b-k1f",
+      "acsCode": "UA.III.B.K1f",
+      "domain": "Weather",
+      "fact": "f. Tornadoes",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.III.B.K1f"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-iii-b-k1g",
+      "acsCode": "UA.III.B.K1g",
+      "domain": "Weather",
+      "fact": "g. Icing",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.III.B.K1g"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-iii-b-k1h",
+      "acsCode": "UA.III.B.K1h",
+      "domain": "Weather",
+      "fact": "h. Hail",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.III.B.K1h"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-iii-b-k1i",
+      "acsCode": "UA.III.B.K1i",
+      "domain": "Weather",
+      "fact": "i. Fog",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.III.B.K1i"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-iii-b-k1j",
+      "acsCode": "UA.III.B.K1j",
+      "domain": "Weather",
+      "fact": "j. Ceiling and visibility",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.III.B.K1j"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-iii-b-k1k",
+      "acsCode": "UA.III.B.K1k",
+      "domain": "Weather",
+      "fact": "k. Lightning",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.III.B.K1k"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-iv-a-k1",
+      "acsCode": "UA.IV.A.K1",
+      "domain": "Loading and Performance",
+      "fact": "General loading and performance, including:",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.IV.A.K1"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-iv-a-k1a",
+      "acsCode": "UA.IV.A.K1a",
+      "domain": "Loading and Performance",
+      "fact": "a. Effects of loading changes",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.IV.A.K1a"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-iv-a-k1b",
+      "acsCode": "UA.IV.A.K1b",
+      "domain": "Loading and Performance",
+      "fact": "b. Balance, stability, and center of gravity",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.IV.A.K1b"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-iv-a-k2",
+      "acsCode": "UA.IV.A.K2",
+      "domain": "Loading and Performance",
+      "fact": "Importance and use of performance data to calculate the effect on the aircraft’s performance of an",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.IV.A.K2"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-a-k1",
+      "acsCode": "UA.V.A.K1",
+      "domain": "Operations",
+      "fact": "Airport operations with and without an operating control tower.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.A.K1"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-a-k2",
+      "acsCode": "UA.V.A.K2",
+      "domain": "Operations",
+      "fact": "The description and use of a Common Traffic Advisory Frequency (CTAF) to monitor manned",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.A.K2"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-a-k3",
+      "acsCode": "UA.V.A.K3",
+      "domain": "Operations",
+      "fact": "Recommended traffic advisory procedures used by manned aircraft pilots such as self-announcing of",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.A.K3"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-a-k4",
+      "acsCode": "UA.V.A.K4",
+      "domain": "Operations",
+      "fact": "Aeronautical advisory communication station (UNICOM) and associated communication",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.A.K4"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-a-k5",
+      "acsCode": "UA.V.A.K5",
+      "domain": "Operations",
+      "fact": "Automatic Terminal Information Service (ATIS).",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.A.K5"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-a-k6",
+      "acsCode": "UA.V.A.K6",
+      "domain": "Operations",
+      "fact": "Aircraft call signs and registration numbers.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.A.K6"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-a-k7",
+      "acsCode": "UA.V.A.K7",
+      "domain": "Operations",
+      "fact": "The phonetic alphabet.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.A.K7"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-a-k8",
+      "acsCode": "UA.V.A.K8",
+      "domain": "Operations",
+      "fact": "Phraseology: altitudes, directions, speed, and time.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.A.K8"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-b-k1",
+      "acsCode": "UA.V.B.K1",
+      "domain": "Operations",
+      "fact": "Types of airports such as towered, uncontrolled towered, heliport, and seaplane bases.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.B.K1"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-b-k2",
+      "acsCode": "UA.V.B.K2",
+      "domain": "Operations",
+      "fact": "ATC towers, such as ensuring the remote pilot can monitor and interpret ATC communications",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.B.K2"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-b-k3",
+      "acsCode": "UA.V.B.K3",
+      "domain": "Operations",
+      "fact": "Runway markings and signage.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.B.K3"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-b-k4",
+      "acsCode": "UA.V.B.K4",
+      "domain": "Operations",
+      "fact": "Traffic patterns used by manned aircraft pilots.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.B.K4"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-b-k5",
+      "acsCode": "UA.V.B.K5",
+      "domain": "Operations",
+      "fact": "Security Identification Display Areas (SIDA).",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.B.K5"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-b-k6",
+      "acsCode": "UA.V.B.K6",
+      "domain": "Operations",
+      "fact": "Sources for airport data.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.B.K6"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-b-k6a",
+      "acsCode": "UA.V.B.K6a",
+      "domain": "Operations",
+      "fact": "a. Aeronautical charts",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.B.K6a"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-b-k6b",
+      "acsCode": "UA.V.B.K6b",
+      "domain": "Operations",
+      "fact": "b. Chart Supplements",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.B.K6b"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-b-k7",
+      "acsCode": "UA.V.B.K7",
+      "domain": "Operations",
+      "fact": "Avoiding bird and wildlife hazards and reporting collisions between aircraft and wildlife.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.B.K7"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-b-k8",
+      "acsCode": "UA.V.B.K8",
+      "domain": "Operations",
+      "fact": "Airport and seaplane base lighting.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.B.K8"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-c-k1",
+      "acsCode": "UA.V.C.K1",
+      "domain": "Operations",
+      "fact": "Emergency planning and communication.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.C.K1"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-c-k2",
+      "acsCode": "UA.V.C.K2",
+      "domain": "Operations",
+      "fact": "Characteristics and potential hazards of lithium batteries.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.C.K2"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-c-k2a",
+      "acsCode": "UA.V.C.K2a",
+      "domain": "Operations",
+      "fact": "a. Safe transportation such as proper inspection and handling",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.C.K2a"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-c-k2b",
+      "acsCode": "UA.V.C.K2b",
+      "domain": "Operations",
+      "fact": "b. Safe charging",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.C.K2b"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-c-k2c",
+      "acsCode": "UA.V.C.K2c",
+      "domain": "Operations",
+      "fact": "c. Safe usage",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.C.K2c"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-c-k2d",
+      "acsCode": "UA.V.C.K2d",
+      "domain": "Operations",
+      "fact": "d. Risks of fires involving lithium batteries",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.C.K2d"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-c-k3",
+      "acsCode": "UA.V.C.K3",
+      "domain": "Operations",
+      "fact": "Loss of aircraft control link and fly-aways.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.C.K3"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-c-k4",
+      "acsCode": "UA.V.C.K4",
+      "domain": "Operations",
+      "fact": "Loss of Global Positioning System (GPS) signal during flight and potential consequences.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.C.K4"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-c-k5",
+      "acsCode": "UA.V.C.K5",
+      "domain": "Operations",
+      "fact": "Frequency spectrums and associated limitations.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.C.K5"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-c-k6",
+      "acsCode": "UA.V.C.K6",
+      "domain": "Operations",
+      "fact": "Procedures for operations over people.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.C.K6"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-c-k7",
+      "acsCode": "UA.V.C.K7",
+      "domain": "Operations",
+      "fact": "Procedures for operations at night.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.C.K7"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-d-k1",
+      "acsCode": "UA.V.D.K1",
+      "domain": "Operations",
+      "fact": "Aeronautical decision-making (ADM).",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.D.K1"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-d-k1a",
+      "acsCode": "UA.V.D.K1a",
+      "domain": "Operations",
+      "fact": "a. Effective team communication",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.D.K1a"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-d-k1b",
+      "acsCode": "UA.V.D.K1b",
+      "domain": "Operations",
+      "fact": "b. Task management",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.D.K1b"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-d-k2",
+      "acsCode": "UA.V.D.K2",
+      "domain": "Operations",
+      "fact": "Crew Resource Management (CRM).",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.D.K2"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-d-k3",
+      "acsCode": "UA.V.D.K3",
+      "domain": "Operations",
+      "fact": "Situational awareness.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.D.K3"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-d-k4",
+      "acsCode": "UA.V.D.K4",
+      "domain": "Operations",
+      "fact": "Hazardous attitudes.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.D.K4"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-d-k5",
+      "acsCode": "UA.V.D.K5",
+      "domain": "Operations",
+      "fact": "Hazard identification and risk assessment.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.D.K5"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-e-k1",
+      "acsCode": "UA.V.E.K1",
+      "domain": "Operations",
+      "fact": "Physiological considerations and their effects on safety such as dehydration and heatstroke.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.E.K1"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-e-k2",
+      "acsCode": "UA.V.E.K2",
+      "domain": "Operations",
+      "fact": "Drug and alcohol use.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.E.K2"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-e-k3",
+      "acsCode": "UA.V.E.K3",
+      "domain": "Operations",
+      "fact": "Prescription and over-the-counter medication.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.E.K3"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-e-k4",
+      "acsCode": "UA.V.E.K4",
+      "domain": "Operations",
+      "fact": "Hyperventilation.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.E.K4"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-e-k5",
+      "acsCode": "UA.V.E.K5",
+      "domain": "Operations",
+      "fact": "Stress and fatigue.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.E.K5"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-e-k6",
+      "acsCode": "UA.V.E.K6",
+      "domain": "Operations",
+      "fact": "Factors affecting vision.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.E.K6"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-e-k7",
+      "acsCode": "UA.V.E.K7",
+      "domain": "Operations",
+      "fact": "Fitness for flight.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.E.K7"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-e-k8",
+      "acsCode": "UA.V.E.K8",
+      "domain": "Operations",
+      "fact": "Physiological aspects of night operation.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.E.K8"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-e-k9",
+      "acsCode": "UA.V.E.K9",
+      "domain": "Operations",
+      "fact": "Night illusions.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.E.K9"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-f-k1",
+      "acsCode": "UA.V.F.K1",
+      "domain": "Operations",
+      "fact": "Basic maintenance.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.F.K1"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-f-k2",
+      "acsCode": "UA.V.F.K2",
+      "domain": "Operations",
+      "fact": "Preflight inspection.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.F.K2"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-f-k3",
+      "acsCode": "UA.V.F.K3",
+      "domain": "Operations",
+      "fact": "Techniques to mitigate mechanical failures of all elements used in sUAS operations such as the battery",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.F.K3"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-f-k4",
+      "acsCode": "UA.V.F.K4",
+      "domain": "Operations",
+      "fact": "Appropriate record keeping.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.F.K4"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-f-k5",
+      "acsCode": "UA.V.F.K5",
+      "domain": "Operations",
+      "fact": "Persons that may perform maintenance on an sUAS.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.F.K5"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-f-k6",
+      "acsCode": "UA.V.F.K6",
+      "domain": "Operations",
+      "fact": "Preflight inspection for night operations.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.F.K6"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    },
+    {
+      "id": "fact-ua-v-f-k7",
+      "acsCode": "UA.V.F.K7",
+      "domain": "Operations",
+      "fact": "Manufacturer's Declaration of Compliance for Category 2 and 3 operations.",
+      "sourceReferences": [
+        {
+          "sourceId": "faa-acs-10b",
+          "locator": "Knowledge element UA.V.F.K7"
+        }
+      ],
+      "lastVerified": "2026-08-07",
+      "reviewStatus": "reviewed"
+    }
+  ]
+}

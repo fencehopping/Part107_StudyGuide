@@ -29,7 +29,7 @@ test("ships installable offline metadata and source-backed artifacts", async () 
     readFile(new URL("../content/source-manifest.json", import.meta.url), "utf8"),
   ]);
   assert.equal(JSON.parse(manifest).display, "standalone");
-  assert.match(worker, /part107-study-coach-v2/);
+  assert.match(worker, /part107-study-coach-v4/);
   assert.equal(JSON.parse(coverage).uncoveredCount, 0);
   assert.ok(JSON.parse(sources).sources.length >= 15);
   await access(new URL("../public/icons/icon-192.png", import.meta.url));

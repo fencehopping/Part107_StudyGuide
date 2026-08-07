@@ -214,7 +214,7 @@ export const OFFICIAL_SAMPLES: Question[] = (officialSamplesJson as OfficialSamp
   const element = ELEMENT_BY_CODE[sample.acsCodes[0]];
   const correct = sample.choices.find((choice) => choice.id === sample.correctChoiceId)?.text || "";
   const explanation = `The validated answer is “${correct}” under ${element?.description || sample.acsCodes[0]}.`;
-  const legacyImage = sample.stem.includes("Figure 22") ? { src: "/faa-ct-8080-2h-figure-22.png", alt: "FAA-CT-8080-2H Figure 22 public sectional chart excerpt" } : undefined;
+  const legacyImage = sample.stem.includes("Figure 22") ? { src: "faa-ct-8080-2h-figure-22.png", alt: "FAA-CT-8080-2H Figure 22 public sectional chart excerpt" } : undefined;
   return {
     ...sample,
     conceptId: `official-${sample.acsCodes[0]}`,
@@ -228,7 +228,7 @@ export const OFFICIAL_SAMPLES: Question[] = (officialSamplesJson as OfficialSamp
   };
 });
 
-const chartImage = { src: "/boston-tac-2026-coastal-excerpt.png", alt: "Official FAA Boston Terminal Area Chart excerpt, effective July 9, 2026, showing Boston Class B shelf markings and the Massachusetts coast" };
+const chartImage = { src: "boston-tac-2026-coastal-excerpt.png", alt: "Official FAA Boston Terminal Area Chart excerpt, effective July 9, 2026, showing Boston Class B shelf markings and the Massachusetts coast" };
 const chartFacts = [
   { id: "70-30", stem: "On the current Boston TAC excerpt, what vertical limits are encoded by the blue Class B marking 70/30?", correct: "A 3,000-foot MSL floor and a 7,000-foot MSL ceiling", distractors: ["A 700-foot AGL floor and a 3,000-foot MSL ceiling", "A 7,000-foot MSL floor and a 30,000-foot MSL ceiling"], explanation: "On a sectional or TAC, the top number is the ceiling and the bottom number is the floor, in hundreds of feet MSL. 70/30 means 7,000 over 3,000 feet MSL." },
   { id: "70-sfc", stem: "The Boston Class B sector marked 70/SFC extends vertically between which limits?", correct: "From the surface to 7,000 feet MSL", distractors: ["From 700 feet AGL to the surface", "From 7,000 feet MSL upward"], explanation: "SFC means the Class B begins at the surface; 70 indicates a 7,000-foot MSL ceiling." },

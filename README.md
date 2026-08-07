@@ -22,6 +22,14 @@ npm run build
 npm run start
 ```
 
+GitHub Pages build:
+
+```bash
+npm run build:pages
+```
+
+Pushes to `main` deploy the static build to `https://fencehopping.github.io/Part107_StudyGuide/` through the repository's GitHub Pages workflow.
+
 ## Verify the project
 
 ```bash

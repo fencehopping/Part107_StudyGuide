@@ -2,7 +2,7 @@
 
 FAA Remote Pilot Certificate Prep is a complete local-first study application for a first-time applicant pursuing an FAA Remote Pilot Certificate under Part 107. It prepares learners for the required Unmanned Aircraft General – Small (UAG) knowledge test using a verified fact catalog and deterministic question templates—never a runtime AI model.
 
-The app includes adaptive practice, topic study, missed-concept review, bookmarks and private notes, 5/10/20/30-question quick quizzes, a 60-question/120-minute mock exam, chart and weather practice, the public FAA sample set, transparent readiness conditions, a separated coastal-operations module, local progress persistence, JSON backup/restore, dark mode, and PWA installation.
+The app includes adaptive practice, topic study, missed-concept review, bookmarks and private notes, 5/10/20/30-question quick quizzes, a 60-question/120-minute mock exam, chart and weather practice, the public FAA sample set, transparent readiness conditions, local progress persistence, JSON backup/restore, dark mode, and PWA installation.
 
 ## Run locally
 

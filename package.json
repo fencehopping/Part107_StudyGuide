@@ -16,6 +16,8 @@
     "lint": "eslint . --ignore-pattern dist --ignore-pattern pages-dist --ignore-pattern .next"
   },
   "dependencies": {
+    "@fontsource-variable/montserrat": "^5.3.0",
+    "@fortawesome/fontawesome-free": "^7.3.1",
     "react": "19.2.6",
     "react-dom": "19.2.6"
   },
